@@ -1,0 +1,6 @@
+{
+  "name": "OrderFlow",
+  "description": "Order & Inventory Management suite with orders, products, inventory movements, customers, payments, demand planning, stock & sales reports, and PDF/Excel exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
